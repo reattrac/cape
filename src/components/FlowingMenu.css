@@ -1,0 +1,123 @@
+.flowing-menu {
+  width: 100%;
+  background: var(--fm-bg, #090909);
+  border-top: 1px solid var(--fm-border, #ffffff);
+  transition: background 0.5s ease, border-color 0.4s ease;
+}
+
+.inverted .flowing-menu {
+  background: #f4f4f4;
+  border-top-color: rgba(0, 0, 0, 0.15);
+}
+
+.fm__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 28px 48px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s ease, border-color 0.4s ease;
+}
+
+.inverted .fm__row {
+  border-bottom-color: rgba(0, 0, 0, 0.12);
+}
+
+.fm__row:hover {
+  background: transparent;
+}
+
+.fm__row-label {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 5rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--fm-text, #ffffff);
+  position: relative;
+  z-index: 2;
+  transition: opacity 0.2s, color 0.4s ease;
+}
+
+.inverted .fm__row-label {
+  color: #000000;
+}
+
+.fm__row:hover .fm__row-label {
+  opacity: 0;
+}
+
+.fm__row-arrow {
+  font-size: 1.5rem;
+  color: var(--fm-text, #ffffff);
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s var(--ease-expo), opacity 0.2s, color 0.4s ease;
+}
+
+.inverted .fm__row-arrow {
+  color: #000000;
+}
+
+.fm__row:hover .fm__row-arrow {
+  opacity: 0;
+}
+
+/* ---- Marquee overlay ---- */
+.fm__marquee {
+  position: absolute;
+  inset: 0;
+  background: var(--fm-marquee-bg, #ffffff);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  opacity: 0;
+  transition: transform 0.35s var(--ease-expo), opacity 0.25s ease;
+  z-index: 3;
+}
+
+.inverted .fm__marquee {
+  background: #000000;
+}
+
+.fm__row:hover .fm__marquee {
+  transform: scaleY(1);
+  opacity: 1;
+}
+
+.fm__marquee-track {
+  display: flex;
+  align-items: center;
+  will-change: transform;
+  white-space: nowrap;
+  animation: fmLoop 12s linear infinite;
+}
+
+@keyframes fmLoop {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-100%, 0, 0); }
+}
+
+.fm__marquee-text {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 4.5rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--fm-marquee-text, #000000);
+  padding-right: 0.3em;
+}
+
+.inverted .fm__marquee-text {
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  .fm__row {
+    padding: 16px 20px;
+  }
+}

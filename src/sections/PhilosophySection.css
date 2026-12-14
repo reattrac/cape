@@ -1,0 +1,114 @@
+.philosophy-section {
+  padding: 120px 0;
+  background: var(--beige-bg);
+  border-bottom: 1.5px solid var(--olive-border);
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.philosophy-left {
+  position: sticky;
+  top: 120px;
+}
+
+.philosophy-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 0.95;
+  color: var(--olive-primary);
+  margin: 16px 0 24px 0;
+  text-transform: uppercase;
+}
+
+.philosophy-desc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--olive-muted);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.philosophy-quote {
+  padding: 24px 28px;
+  background: var(--beige-card);
+  border: 1.5px solid var(--olive-border);
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--olive-primary);
+}
+
+.philosophy-quote span {
+  display: block;
+  font-style: normal;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--olive-muted);
+  margin-top: 12px;
+  text-transform: uppercase;
+}
+
+.manifesto-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.manifesto-card {
+  background: var(--beige-card);
+  border: 1.5px solid var(--olive-border);
+  padding: 32px;
+  border-radius: 6px;
+  transition: all 0.3s var(--ease-expo);
+}
+
+.manifesto-card:hover {
+  border-color: var(--olive-primary);
+  transform: translateX(6px);
+}
+
+.manifesto-card__num {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--olive-muted);
+  margin-bottom: 10px;
+}
+
+.manifesto-card__title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--olive-primary);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.manifesto-card__text {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--olive-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .philosophy-section {
+    padding: 80px 0;
+  }
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .philosophy-left {
+    position: static;
+  }
+  .manifesto-card {
+    padding: 24px 20px;
+  }
+}

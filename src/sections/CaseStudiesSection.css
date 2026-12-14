@@ -1,0 +1,387 @@
+.case-studies-section {
+  padding: 120px 0;
+  background: var(--beige-bg);
+  border-bottom: 1.5px solid var(--olive-border);
+}
+
+.cases-header {
+  margin-bottom: 60px;
+  max-width: 900px;
+}
+
+.cases-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5.5vw, 5.5rem);
+  line-height: 0.95;
+  color: var(--olive-primary);
+  margin: 16px 0 20px 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.cases-title--stroke {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--olive-primary);
+}
+
+.cases-intro {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  color: var(--olive-muted);
+  font-weight: 400;
+  line-height: 1.7;
+  max-width: 720px;
+}
+
+/* High Performance Telemetry Console */
+.telemetry-console {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 28px;
+  background: var(--beige-card);
+  border: 1.5px solid var(--olive-border);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0;
+  box-shadow: 0 20px 40px rgba(36, 48, 30, 0.12);
+}
+
+.console-nav {
+  border-right: 1.5px solid var(--olive-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.console-nav__header {
+  padding: 24px 20px;
+  border-bottom: 1.5px solid var(--olive-border);
+}
+
+.console-nav__badge {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--olive-muted);
+  text-transform: uppercase;
+}
+
+.console-tabs {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.console-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 24px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--olive-border);
+  color: var(--olive-muted);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+.console-tab:hover {
+  background: rgba(36, 48, 30, 0.05);
+  color: var(--olive-primary);
+}
+
+.console-tab--active {
+  background: var(--beige-bg) !important;
+  color: var(--olive-primary) !important;
+}
+
+.console-tab--active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--olive-primary);
+}
+
+.tab-num {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--olive-muted);
+  margin-bottom: 4px;
+}
+
+.tab-client {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.tab-outcome {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--olive-muted);
+}
+
+.console-display {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.console-visual {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  background: var(--beige-surface);
+  border: 1px solid var(--olive-border);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.console-chart-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.console-overlay-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--olive-primary);
+  color: var(--beige-bg);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  padding: 6px 16px;
+  border-radius: 100vw;
+  text-transform: uppercase;
+}
+
+.console-client-tag {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--olive-muted);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.console-stat-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  letter-spacing: 0.02em;
+  color: var(--olive-primary);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.console-detail-text {
+  font-family: var(--font-body);
+  font-size: 1.02rem;
+  color: var(--olive-muted);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.console-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.console-metric-card {
+  background: var(--beige-bg);
+  border: 1px solid var(--olive-border);
+  padding: 16px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metric-card__val {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--olive-primary);
+  line-height: 1;
+}
+
+.metric-card__lbl {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--olive-muted);
+  text-transform: uppercase;
+}
+
+.console-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Cases Grid */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.case-card {
+  background: var(--beige-card);
+  border: 1.5px solid var(--olive-border);
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s var(--ease-expo);
+  cursor: pointer;
+}
+
+.case-card:hover,
+.case-card--selected {
+  border-color: var(--olive-primary);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(36, 48, 30, 0.15);
+}
+
+.case-card__visual {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: var(--beige-surface);
+  overflow: hidden;
+  border-bottom: 1px solid var(--olive-border);
+}
+
+.case-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case-card__overlay-tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--olive-primary);
+  color: var(--beige-bg);
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  padding: 6px 12px;
+  border-radius: 100vw;
+  text-transform: uppercase;
+}
+
+.case-card__content {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.case-card__client {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--olive-muted);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.case-card__stat {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.02em;
+  color: var(--olive-primary);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.case-card__detail {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--olive-muted);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.case-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.case-tag {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--olive-primary);
+  background: var(--beige-bg);
+  border: 1px solid var(--olive-border);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+@media (max-width: 1100px) {
+  .telemetry-console {
+    grid-template-columns: 1fr;
+  }
+  .console-nav {
+    border-right: none;
+    border-bottom: 1.5px solid var(--olive-border);
+  }
+  .console-tabs {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+  .console-tab {
+    min-width: 240px;
+    border-bottom: none;
+    border-right: 1px solid var(--olive-border);
+  }
+  .cases-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .console-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .case-studies-section {
+    padding: 80px 0;
+  }
+  .cases-grid {
+    grid-template-columns: 1fr;
+  }
+  .console-display {
+    padding: 20px;
+  }
+  .console-visual {
+    height: 180px;
+  }
+  .case-card__content {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,184 @@
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 130px 0 60px 0;
+  background: var(--beige-bg);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(243, 236, 224, 0.25) 0%, rgba(243, 236, 224, 0.9) 100%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  border: 1.5px solid var(--olive-border);
+  background: rgba(36, 48, 30, 0.04);
+  backdrop-filter: blur(10px);
+  border-radius: 100vw;
+  margin-bottom: 28px;
+}
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--olive-primary);
+  box-shadow: 0 0 10px rgba(36, 48, 30, 0.5);
+}
+
+.badge-text {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--olive-primary);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 8vw, 8rem);
+  letter-spacing: 0.02em;
+  line-height: 0.95;
+  color: var(--olive-primary);
+  max-width: 1100px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.hero-title--outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--olive-primary);
+}
+
+.hero-subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  color: var(--olive-muted);
+  max-width: 700px;
+  margin-bottom: 40px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.btn-arrow {
+  transition: transform 0.25s ease;
+}
+
+.btn--primary:hover .btn-arrow {
+  transform: translateY(3px);
+}
+
+.hero-footer-meta {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  border-top: 1.5px solid var(--olive-border);
+  padding-top: 28px;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.meta-num {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--olive-muted);
+}
+
+.meta-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--olive-primary);
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 100px 0 40px 0;
+    min-height: auto;
+  }
+
+  .hero-header-badge {
+    padding: 6px 14px;
+    margin-bottom: 20px;
+  }
+
+  .badge-text {
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+  }
+
+  .hero-title {
+    font-size: clamp(2.4rem, 10vw, 4rem);
+    margin-bottom: 16px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 36px;
+    gap: 12px;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 24px;
+    font-size: 0.75rem;
+  }
+
+  .hero-footer-meta {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-top: 20px;
+  }
+}

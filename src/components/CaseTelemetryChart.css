@@ -1,0 +1,204 @@
+/* Case Telemetry Visualizer Chart Styling */
+.telemetry-chart-widget {
+  width: 100%;
+  height: 100%;
+  background: var(--beige-card);
+  border: 1px solid var(--olive-border);
+  border-radius: 4px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.telemetry-chart-widget--compact {
+  padding: 0.85rem;
+}
+
+/* Header */
+.telemetry-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.chart-header-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-pulse-icon {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--olive-primary);
+  box-shadow: 0 0 0 0 rgba(36, 48, 30, 0.7);
+  animation: pulse-olive 2s infinite;
+}
+
+@keyframes pulse-olive {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(36, 48, 30, 0.6);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(36, 48, 30, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(36, 48, 30, 0);
+  }
+}
+
+.chart-status-text {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--olive-muted);
+  text-transform: uppercase;
+}
+
+/* Timeframe Tabs */
+.chart-timeframe-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.tf-btn {
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--beige-bg);
+  border: 1px solid var(--olive-border);
+  color: var(--olive-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tf-btn--active {
+  background: var(--olive-primary);
+  color: var(--beige-bg);
+  border-color: var(--olive-primary);
+}
+
+/* Canvas Area */
+.chart-canvas-area {
+  width: 100%;
+  margin: 0.25rem 0;
+}
+
+.chart-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.milestone-dot {
+  transition: all 0.2s ease;
+}
+
+.milestone-group:hover .milestone-dot {
+  transform: scale(1.3);
+  fill: var(--olive-primary);
+}
+
+.milestone-label-x {
+  font-family: var(--font-sans);
+  font-size: 8px;
+  font-weight: 700;
+  fill: var(--olive-muted);
+}
+
+/* Active Telemetry Node Display */
+.chart-active-telemetry {
+  background: var(--beige-bg);
+  border: 1.5px solid var(--olive-border);
+  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+  margin-top: 0.5rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.active-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meta-period {
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--olive-muted);
+}
+
+.meta-val {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--olive-primary);
+  letter-spacing: 0.04em;
+}
+
+.active-detail {
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  color: var(--olive-primary);
+  font-weight: 500;
+}
+
+/* Bars Cluster */
+.chart-bars-cluster {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 0.75rem;
+}
+
+.bar-node {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bar-node-top {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--olive-muted);
+}
+
+.bar-val {
+  color: var(--olive-primary);
+  font-weight: 800;
+}
+
+.bar-track {
+  width: 100%;
+  height: 5px;
+  background: var(--beige-surface);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--olive-primary);
+  border-radius: 3px;
+  transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,136 @@
+.proof-section {
+  padding: 120px 0;
+  background: var(--beige-bg);
+  border-bottom: 1.5px solid var(--olive-border);
+}
+
+.proof-header {
+  margin-bottom: 64px;
+  max-width: 900px;
+}
+
+.proof-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5.5vw, 5.5rem);
+  line-height: 0.95;
+  color: var(--olive-primary);
+  margin: 16px 0 20px 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.proof-title--stroke {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--olive-primary);
+}
+
+.proof-intro {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  color: var(--olive-muted);
+  font-weight: 400;
+  line-height: 1.7;
+  max-width: 720px;
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.proof-card {
+  background: var(--beige-card);
+  border: 1.5px solid var(--olive-border);
+  padding: 40px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s var(--ease-expo);
+}
+
+.proof-card:hover {
+  border-color: var(--olive-primary);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(36, 48, 30, 0.12);
+}
+
+.proof-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.proof-card__val {
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 5vw, 4.8rem);
+  color: var(--olive-primary);
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.proof-card__badge {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--olive-muted);
+  border: 1px solid var(--olive-border);
+  padding: 6px 12px;
+  border-radius: 100vw;
+  text-transform: uppercase;
+  background: var(--beige-bg);
+}
+
+.proof-card__label {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.06em;
+  color: var(--olive-primary);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.proof-card__detail {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--olive-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.proof-card__chart-container {
+  width: 100%;
+  height: 140px;
+  background: var(--beige-surface);
+  border: 1px solid var(--olive-border);
+  border-radius: 4px;
+  overflow: hidden;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.proof-card__svg-chart {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+@media (max-width: 900px) {
+  .proof-section {
+    padding: 80px 0;
+  }
+  .proof-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .proof-card {
+    padding: 28px 20px;
+  }
+}
