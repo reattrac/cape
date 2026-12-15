@@ -1,0 +1,30 @@
+{
+  "name": "cape",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "node node_modules/vite/bin/vite.js build",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "check": "npm test && npm run build"
+  },
+  "dependencies": {
+    "@use-gesture/react": "^10.3.1",
+    "motion": "^11.11.16",
+    "ogl": "^1.0.11",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

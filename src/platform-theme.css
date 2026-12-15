@@ -1,0 +1,133 @@
+/* New operational screens inherit the exact CAPE tokens and components.
+   Original index.css, section CSS and component CSS remain unchanged. */
+.platform-scope { background: var(--beige-bg); color: var(--olive-primary); font: 15px/1.65 var(--font-body); }
+.platform-scope h1, .platform-scope h2, .platform-scope h3, .platform-scope h4 { font-family: var(--font-display); color: var(--olive-primary); letter-spacing: .02em; font-weight: 400; text-transform: uppercase; line-height: 1.05; }
+.platform-scope h1 { font-size: clamp(2.8rem, 5.5vw, 5.5rem); }
+.platform-scope h2 { font-size: 2.1rem; }
+.platform-scope h3 { font-size: 1.6rem; }
+.platform-scope h4 { font-size: 1.35rem; }
+.platform-scope p, .platform-scope small, .platform-scope .muted { color: var(--olive-muted); }
+.platform-scope p { line-height: 1.7; }
+.platform-scope input, .platform-scope textarea, .platform-scope select { background: var(--beige-bg); border: 1.5px solid var(--olive-border); border-radius: 4px; color: var(--olive-primary); font-family: var(--font-body); font-size: 15px; }
+.platform-scope input:focus, .platform-scope textarea:focus, .platform-scope select:focus { border-color: var(--olive-primary); outline-color: var(--olive-muted); }
+.platform-scope input::placeholder, .platform-scope textarea::placeholder { color: var(--olive-muted); opacity: .85; }
+.platform-scope input[type="checkbox"], .platform-scope input[type="radio"] { accent-color: var(--olive-primary); }
+.platform-scope .container { width: 100%; max-width: 1320px; padding-left: 32px; padding-right: 32px; margin-left: auto; margin-right: auto; }
+.platform-scope .eyebrow { font: 700 .65rem/1.6 var(--font-sans); letter-spacing: .18em; color: var(--olive-muted); text-transform: uppercase; }
+.platform-scope .eyebrow::before { content: ''; height: 1.5px; width: 20px; background: currentColor; flex-shrink: 0; }
+.platform-scope .btn { font-family: var(--font-sans); font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 13px 23px; border-radius: 100vw; border: 1.5px solid var(--olive-primary); line-height: 1.5; min-height: 42px; gap: 8px; box-shadow: none; }
+.platform-scope .btn--primary, .platform-scope .btn-primary, .platform-scope .btn-lime { background: var(--olive-primary); color: var(--beige-bg); }
+.platform-scope .btn--primary:hover { background: var(--olive-dark); box-shadow: 0 6px 18px rgba(0,0,0,.2); transform: translateY(-2px); }
+.platform-scope .btn--secondary, .platform-scope .btn-secondary, .platform-scope .btn-ghost { background: transparent; color: var(--olive-primary); border-color: var(--olive-border); }
+.platform-scope .btn--secondary:hover { background: rgba(0,0,0,.05); border-color: var(--olive-primary); }
+.platform-scope .btn svg { flex-shrink: 0; }
+.platform-scope .panel, .platform-scope .stat-card, .platform-scope .review-card, .platform-scope .checkin-main, .platform-scope .checkin-timeline, .platform-scope .application-form, .platform-scope .enrollment-summary, .platform-scope .login-card, .platform-scope .verification-result, .platform-scope .resource-card, .platform-scope .assessment-card, .platform-scope .certificate-card { background: var(--beige-card); border: 1.5px solid var(--olive-border); border-radius: 6px; box-shadow: none; }
+.platform-scope .panel-heading { border-bottom-color: var(--olive-border); }
+.platform-scope .panel-heading h2 { font-size: 1.8rem; }
+.platform-scope .panel, .platform-scope .checkin-main { padding: 28px; }
+.platform-scope .page-heading { margin-bottom: 28px; align-items: flex-end; }
+.platform-scope .page-heading h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 4.8vw, 4.8rem); line-height: 1; letter-spacing: .02em; font-weight: 400; max-width: none; }
+.platform-scope .page-heading p { font-size: 1rem; margin-top: 14px; }
+.platform-scope .stats-grid { gap: 24px; margin-top: 24px; margin-bottom: 28px; }
+.platform-scope .stat-card { padding: 26px; }
+.platform-scope .stat-card > strong { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 3.4vw, 3.6rem); letter-spacing: .02em; line-height: 1.1; color: var(--olive-primary); }
+.platform-scope .stat-label { font: 700 .65rem/1.5 var(--font-sans); letter-spacing: .1em; color: var(--olive-muted); }
+.platform-scope .stat-card > small { font-size: .73rem; line-height: 1.5; }
+.platform-scope .stat-accent { background: var(--beige-surface); }
+.platform-scope .stat-accent > strong, .platform-scope .stat-accent small, .platform-scope .stat-accent .stat-label { color: var(--olive-primary); }
+.platform-scope .badge { font: 700 .61rem/1.5 var(--font-sans); letter-spacing: .08em; border: 1px solid var(--olive-border); border-radius: 100vw; background: var(--beige-bg); color: var(--olive-primary); padding: 5px 10px; text-transform: uppercase; }
+.platform-scope .badge-approved, .platform-scope .badge-active, .platform-scope .badge-paid { background: var(--olive-primary); color: var(--beige-bg); }
+.platform-scope .badge > span { background: currentColor; }
+.platform-scope .badge-revision, .platform-scope .badge-overdue, .platform-scope .badge-failed, .platform-scope .badge-needs_support { color: #555555; }
+.platform-scope .student-banner, .platform-scope .admin-focus-strip, .platform-scope .project-hero { background: var(--beige-surface); border: 1.5px solid var(--olive-border); border-radius: 6px; color: var(--olive-primary); }
+.platform-scope .student-banner strong, .platform-scope .admin-focus-strip strong { color: var(--olive-primary); }
+.platform-scope .student-banner p, .platform-scope .admin-focus-strip p, .platform-scope .project-hero p { color: var(--olive-muted); }
+.platform-scope .banner-tag { background: var(--beige-bg); color: var(--olive-primary); border-color: var(--olive-border); }
+.platform-scope .focus-card { background: var(--olive-primary); border-radius: 6px; }
+.platform-scope .focus-card h2, .platform-scope .focus-card .eyebrow, .platform-scope .focus-card .text-link { color: var(--beige-bg); }
+.platform-scope .focus-card p { color: var(--beige-surface); }
+.platform-scope .focus-card .btn { background: var(--beige-bg); color: var(--olive-primary); }
+.platform-scope .focus-card .focus-icon { color: var(--beige-bg); }
+.platform-scope .alert { background: var(--beige-surface); color: var(--olive-primary); border: 1px solid var(--olive-border); border-radius: 4px; }
+.platform-scope .alert-warning { border-left: 3px solid #555555; }
+.platform-scope .alert strong { color: var(--olive-primary); }
+.platform-scope .tabs, .platform-scope .template-nav, .platform-scope .field-group { background: var(--beige-card); border-color: var(--olive-border); }
+.platform-scope .tabs > button { font-family: var(--font-sans); font-size: .7rem; border-radius: 100vw; color: var(--olive-primary); }
+.platform-scope .tabs > button.active, .platform-scope .template-nav > button.active { color: var(--beige-bg); background: var(--olive-primary); }
+.platform-scope .tabs > button.active span { color: var(--beige-bg); }
+.platform-scope .field > .field-label, .platform-scope .field-label, .platform-scope .program-fieldset legend { font: 700 .7rem/1.6 var(--font-sans); text-transform: uppercase; letter-spacing: .08em; color: var(--olive-primary); }
+.platform-scope .field > small { font-size: .76rem; }
+.platform-scope .form-grid { gap: 22px; }
+.platform-scope .modal { background: var(--beige-card); border: 1.5px solid var(--olive-border); border-radius: 8px; color: var(--olive-primary); }
+.platform-scope .modal-heading { border-bottom-color: var(--olive-border); }
+.platform-scope .modal-heading h2 { font-size: 2rem; }
+.platform-scope .modal::backdrop { background: rgba(0,0,0,.45); backdrop-filter: blur(8px); }
+.platform-scope .data-table th { font-family: var(--font-sans); text-transform: uppercase; letter-spacing: .08em; color: var(--olive-muted); }
+.platform-scope .data-table td { border-color: var(--olive-border); }
+.platform-scope .empty-state { border-color: var(--olive-border); background: var(--beige-card); }
+.platform-scope .empty-state h3 { font-size: 2.3rem; }
+.platform-scope .login-story h1 { font-size: clamp(3.5rem, 7vw, 7rem); line-height: .95; letter-spacing: .02em; }
+.platform-scope .login-card h2 { font-size: 2.8rem; }
+.platform-scope .login-story p { font-size: 1.1rem; }
+.platform-scope .login-decoration > span { background: var(--beige-surface); border-radius: 6px; color: var(--olive-primary); border-color: var(--olive-border); }
+.platform-scope .application-form h2 { font-size: 2.2rem; }
+.platform-scope .apply-page > h1, .platform-scope .verify-intro > h1 { font-size: clamp(3rem, 6vw, 6rem); line-height: 1; }
+.platform-scope .enrollment-summary .summary-price { font: 400 4.5rem/1.1 var(--font-display); letter-spacing: .02em; color: var(--olive-primary); }
+.platform-scope .enrollment-summary h3 { font-size: 2.2rem; }
+.platform-scope .program-option { background: var(--beige-bg); border-radius: 4px; }
+.platform-scope .program-option.selected { background: var(--beige-surface); border-color: var(--olive-primary); }
+.platform-scope .program-option b { font-family: var(--font-display); font-weight: 400; font-size: 2rem; }
+.platform-scope .program-option strong { color: var(--olive-primary); }
+.platform-scope .form-steps .active > span { background: var(--olive-primary); color: var(--beige-bg); }
+.platform-scope .checkin-timeline > button.selected { background: var(--beige-surface); border-color: var(--olive-primary); }
+.platform-scope .checkin-header h2 { font-size: 2.3rem; }
+.platform-scope .week-number { font-family: var(--font-display); font-size: 1.2rem; }
+.platform-scope .score-big { font-family: var(--font-display); }
+.platform-scope .text-btn, .platform-scope .text-link { color: var(--olive-primary); }
+.platform-scope .preserve { overflow-wrap: anywhere; }
+.platform-scope .toast { background: var(--olive-primary); color: var(--beige-bg); border-color: var(--olive-border); }
+.platform-scope .toast.error { background: #555555; }
+.platform-scope .toast button { color: inherit; }
+.platform-scope .certificate-art { background: var(--beige-surface); border-color: var(--olive-border); }
+.platform-scope .checkin-main .field input[type="number"] { max-width: 100%; }
+.platform-public { padding-top: 100px; min-height: 75vh; }
+.cape-workspace-meta { display:flex; align-items:center; justify-content:space-between; gap:16px; margin:24px 0; }
+.cape-workspace-tabs { display:flex; flex-wrap:wrap; gap:8px; border-bottom:1.5px solid var(--olive-border); padding-bottom:24px; }
+.cape-workspace-tab { display:inline-flex; align-items:center; gap:10px; border:1.5px solid var(--olive-border); padding:12px 16px; background:var(--beige-card); border-radius:4px; font:700 .72rem/1.5 var(--font-sans); letter-spacing:.08em; transition:all .2s var(--ease-expo); }
+.cape-workspace-tab > span { font:400 1.1rem/1 var(--font-display); opacity:.65; }
+.cape-workspace-tab:hover, .cape-workspace-tab.is-active { background:var(--olive-primary); color:var(--beige-bg); border-color:var(--olive-primary); }
+.platform-scope .cape-workspace-main { padding-top:36px; padding-bottom:64px; }
+.cape-workspace-footer { display:flex; justify-content:space-between; gap:20px; border-top:1.5px solid var(--olive-border); padding-top:24px; padding-bottom:30px; font:700 .62rem/1.8 var(--font-sans); letter-spacing:.13em; color:var(--olive-muted); }
+@media(max-width:900px) {
+  .platform-scope .stats-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+  .platform-scope .page-heading h1 { font-size:3.2rem; }
+}
+@media(max-width:768px) {
+  .platform-scope .container { padding-left:20px; padding-right:20px; }
+  .platform-scope .page-heading { align-items:flex-start; }
+  .platform-scope .page-heading h1 { font-size:clamp(2.5rem,10vw,3.2rem); }
+  .platform-scope .page-heading p { font-size:.95rem; }
+  .platform-scope .stat-card { padding:20px 16px; }
+  .platform-scope .stat-card > strong { font-size:2.5rem; }
+  .platform-scope .stat-card > small { font-size:.7rem; }
+  .platform-scope .stat-label { font-size:.6rem; }
+  .platform-scope .panel, .platform-scope .checkin-main { padding:22px 18px; }
+  .platform-scope .btn { font-size:.68rem; padding:13px 20px; }
+  .platform-scope .login-story h1 { font-size:4rem; }
+  .platform-scope .login-card h2 { font-size:2.2rem; }
+  .platform-scope .checkin-timeline { max-width:100%; }
+  .platform-scope .form-navigation .btn { width:auto; }
+  .cape-workspace-meta { align-items:flex-start; flex-direction:column; gap:12px; }
+  .cape-workspace-tabs { flex-wrap:nowrap; overflow-x:auto; padding-bottom:16px; scrollbar-width:thin; }
+  .cape-workspace-tab { flex-shrink:0; padding:12px 14px; }
+  .cape-workspace-footer { flex-direction:column; gap:8px; }
+  .platform-public { padding-top:75px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .cape-workspace-tab { transition:none; }
+}
+@media(max-width:768px) {
+  .platform-scope .login-section { grid-template-columns:minmax(0,1fr); }
+  .platform-scope .login-story, .platform-scope .login-card { min-width:0; }
+  .platform-scope .login-story h1 { font-size:clamp(2.8rem,12vw,4rem); }
+}

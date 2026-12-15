@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <rect width="800" height="500" fill="#000000" />
+  <g stroke="#222222" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="60" y1="100" x2="740" y2="100" />
+    <line x1="60" y1="200" x2="740" y2="200" />
+    <line x1="60" y1="300" x2="740" y2="300" />
+    <line x1="60" y1="400" x2="740" y2="400" />
+  </g>
+  <text x="60" y="45" fill="#888888" font-family="Inter, sans-serif" font-size="12" letter-spacing="3" font-weight="600">SERP DOMINANCE // PAGE 1 DISTRIBUTION</text>
+  <text x="740" y="45" fill="#ffffff" font-family="Bebas Neue, sans-serif" font-size="28" text-anchor="end" letter-spacing="1">400+ POS #1-3</text>
+
+  <!-- Bars for Position Breakdown -->
+  <!-- Pos 1-3 -->
+  <rect x="100" y="120" width="100" height="280" fill="#ffffff" rx="2" />
+  <text x="150" y="110" fill="#ffffff" font-family="Inter, sans-serif" font-size="14" font-weight="800" text-anchor="middle">412</text>
+  <text x="150" y="430" fill="#888888" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">POS #1-3</text>
+
+  <!-- Pos 4-10 -->
+  <rect x="260" y="180" width="100" height="220" fill="#888888" rx="2" />
+  <text x="310" y="170" fill="#ffffff" font-family="Inter, sans-serif" font-size="14" font-weight="800" text-anchor="middle">294</text>
+  <text x="310" y="430" fill="#888888" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">POS #4-10</text>
+
+  <!-- Pos 11-20 -->
+  <rect x="420" y="260" width="100" height="140" fill="#444444" rx="2" />
+  <text x="470" y="250" fill="#ffffff" font-family="Inter, sans-serif" font-size="14" font-weight="800" text-anchor="middle">140</text>
+  <text x="470" y="430" fill="#888888" font-family="Inter, sans-serif" font-size="11" text-anchor="middle">POS #11-20</text>
+
+  <!-- Total Velocity -->
+  <rect x="580" y="80" width="100" height="320" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 4" rx="2" />
+  <text x="630" y="70" fill="#ffffff" font-family="Inter, sans-serif" font-size="14" font-weight="800" text-anchor="middle">846 TOTAL</text>
+  <text x="630" y="430" fill="#ffffff" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">TOPICAL SCORE</text>
+</svg>

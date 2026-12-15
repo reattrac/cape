@@ -1,0 +1,165 @@
+{
+  "basis": "Original user upload cape.zip, not the previous redesigned delivery.",
+  "files": [
+    {
+      "path": "src/components/BookingModal.css",
+      "kind": "original-stylesheet",
+      "sha256": "54cf34e51d8ea3ddc0d14f87a176eaa1c6e435de94ea5c35c919a3e1d6ee4e10"
+    },
+    {
+      "path": "src/components/CaseTelemetryChart.css",
+      "kind": "original-stylesheet",
+      "sha256": "52583c512768eba353025d37adcdaae58bd0a75bee429e11f365744c992d307e"
+    },
+    {
+      "path": "src/components/DomeGallery.css",
+      "kind": "original-stylesheet",
+      "sha256": "34f02226b6269de61a8537ca72b1be99b513ca2996ed355f9df904e3155395c1"
+    },
+    {
+      "path": "src/components/Ferrofluid.css",
+      "kind": "original-stylesheet",
+      "sha256": "2b444713862e4af8a216cf5e56c21345539a5d81211cb0df7861307e8ec99639"
+    },
+    {
+      "path": "src/components/FlowingMenu.css",
+      "kind": "original-stylesheet",
+      "sha256": "49cc9af96463c818e0a37bb44c7c7bf856e677debfeb841cbc533eecadf03065"
+    },
+    {
+      "path": "src/components/GooeyNav.css",
+      "kind": "original-stylesheet",
+      "sha256": "62b5914f1587b88ce987424f5a3e3d079190d4d46b39765b0c200818019b95ff"
+    },
+    {
+      "path": "src/components/InteractiveMetrics.css",
+      "kind": "original-stylesheet",
+      "sha256": "6c04e4d0b41dd8b61555c2a06568f61e35ef1de904fc68f6a09b27c581180de4"
+    },
+    {
+      "path": "src/components/Logo.css",
+      "kind": "original-stylesheet",
+      "sha256": "12d0e90e6ef74e86ec7feecf5c117c73784d3ccfd8c8ad8a8ba9cfa59eaec8f4"
+    },
+    {
+      "path": "src/components/Nav.css",
+      "kind": "original-stylesheet",
+      "sha256": "f8069de526590f133c3936670d8ad6d4d63044a74ae73ec949840fb56796fd84"
+    },
+    {
+      "path": "src/components/RotatingText.css",
+      "kind": "original-stylesheet",
+      "sha256": "e0caebdb607bb39393a05ed58cabc526defbe8108fd05d7edada1e866b61ffdc"
+    },
+    {
+      "path": "src/components/Ticker.css",
+      "kind": "original-stylesheet",
+      "sha256": "1c5bec1a5f730204298f3cf65f8ce9390db76cc570130c286b061eb1067e1919"
+    },
+    {
+      "path": "src/index.css",
+      "kind": "original-stylesheet",
+      "sha256": "6a7c85e574055821ad07b372b686c5a228790d829b40cd3db4c8b864b3f47a80"
+    },
+    {
+      "path": "src/pages/PageLayout.css",
+      "kind": "original-stylesheet",
+      "sha256": "ad61f7e75bf4567a3e27958ffd3faacda7c96d7912a156e21a0ca73155b29f74"
+    },
+    {
+      "path": "src/sections/CTASection.css",
+      "kind": "original-stylesheet",
+      "sha256": "36f311343d8cbae581bfad1bf27360784f21208730a7b9241fed63c1c456f9ec"
+    },
+    {
+      "path": "src/sections/CaseStudiesSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "8798d8d0a789dc3937ef31de9df685b25c8c9626c477184dc75f60aca746f81d"
+    },
+    {
+      "path": "src/sections/FooterSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "8355b89c4f1b9902cd161eff73e84e91e8edb0ee3b9cd65e1be594cbaa5f2c32"
+    },
+    {
+      "path": "src/sections/Hero.css",
+      "kind": "original-stylesheet",
+      "sha256": "8828cf7ee21a36bf71cf34fc6165bc6f50ae08a5bdf336899fb0019dcf9a9627"
+    },
+    {
+      "path": "src/sections/PhilosophySection.css",
+      "kind": "original-stylesheet",
+      "sha256": "bc52a898a562b071039dd801accac36e90910216e589d80590d782d13682b22e"
+    },
+    {
+      "path": "src/sections/PortfolioSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "3db8ed9e63e1f565eac5a282432cee016af7d9be39bff595a5b8b8d73f48370c"
+    },
+    {
+      "path": "src/sections/ProcessSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "f22c1dc60e1ee33ef746ed9403661f81f1eeb6e63e5605425ecbbe239dd8e8b3"
+    },
+    {
+      "path": "src/sections/ProofSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "3d009eefe76f585a6036d13bf8cd1fea9a11c1eac032088fffcdbddead657203"
+    },
+    {
+      "path": "src/sections/ServicesSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "04675a1a021533cacc23b6d784b9975cc2b180c76edf43486262fc8221a900c7"
+    },
+    {
+      "path": "src/sections/TickerSection.css",
+      "kind": "original-stylesheet",
+      "sha256": "ac95443820eeb478dc20be81a08e4d5be68816a07bdffd7aa5534d00154b2716"
+    },
+    {
+      "path": "src/components/Ferrofluid.jsx",
+      "kind": "original-component",
+      "sha256": "156d249aec537c49803fb9f868996eacdce6ae832ef624ba3d048873c588415f"
+    },
+    {
+      "path": "src/components/Ticker.jsx",
+      "kind": "original-component",
+      "sha256": "c61fd4f67f21a5a4d634d67ddd0d09d40d0c1b11003fa2d64c23405b85a8879d"
+    },
+    {
+      "path": "src/components/FlowingMenu.jsx",
+      "kind": "original-component",
+      "sha256": "40537d73b3f8d1eeee3a0bec91f1344c3ce7f04d118f125ff1d909301762abc8"
+    },
+    {
+      "path": "src/components/RotatingText.jsx",
+      "kind": "original-component",
+      "sha256": "7d3e9bd8366231aeb5b88e97637df3232a285422598dd8cc8104fb2079ec4316"
+    },
+    {
+      "path": "src/components/Logo.jsx",
+      "kind": "original-component",
+      "sha256": "624ac1e26d9bf9ac96070a6b7ec50e45cf0b56aaf7955f02ab003c05cbed5805"
+    },
+    {
+      "path": "src/components/GooeyNav.jsx",
+      "kind": "original-component",
+      "sha256": "8c9f2178c66da37486a83b52f68348ccfd232f88967ab1808778c756df9c2ff0"
+    },
+    {
+      "path": "src/components/DomeGallery.jsx",
+      "kind": "original-component",
+      "sha256": "8016c86825536a4d489571fe55bc2ad9beb9cc10a8866c8ec7fd291be42c8574"
+    },
+    {
+      "path": "public/logo_black.png",
+      "kind": "original-brand-asset",
+      "sha256": "023d91e5a89c03664227c00bf21bb35de68aad9283e1197260d997e8a4ecedb1"
+    },
+    {
+      "path": "public/fav.png",
+      "kind": "original-brand-asset",
+      "sha256": "feb3fdeae456c3e8cf9d596f647445d0f2c321d429a1b485f472d71e0bb8b8f9"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+.project-workflow {
+  width: 100%;
+  min-height: 100%;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--beige-card);
+  border: 1px solid var(--olive-border);
+  color: var(--olive-primary);
+}
+
+.project-workflow--compact {
+  padding: 0.85rem;
+  gap: 0.75rem;
+}
+
+.workflow-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.workflow-kicker,
+.workflow-filter,
+.workflow-step-number,
+.workflow-detail > span {
+  color: var(--olive-muted);
+  font: 700 0.6rem/1.5 var(--font-sans);
+  letter-spacing: 0.1em;
+}
+
+.workflow-filters {
+  display: flex;
+  gap: 4px;
+}
+
+.workflow-filter {
+  padding: 4px 8px;
+  border: 1px solid var(--olive-border);
+  background: var(--beige-bg);
+  cursor: pointer;
+}
+
+.workflow-filter.is-active {
+  color: var(--beige-bg);
+  background: var(--olive-primary);
+}
+
+.workflow-title {
+  margin: 0;
+  font: 400 1rem/1.2 var(--font-display);
+  letter-spacing: 0.06em;
+}
+
+.workflow-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workflow-steps li {
+  min-width: 0;
+}
+
+.workflow-step {
+  width: 100%;
+  min-height: 64px;
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--olive-border);
+  background: var(--beige-bg);
+  color: var(--olive-primary);
+  text-align: left;
+  font: 700 0.56rem/1.25 var(--font-sans);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.workflow-step.is-active {
+  border-color: var(--olive-primary);
+  box-shadow: inset 0 -3px var(--olive-primary);
+}
+
+.workflow-step.is-active .workflow-step-number {
+  color: var(--olive-primary);
+}
+
+.workflow-detail {
+  min-height: 58px;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--olive-border);
+  background: var(--beige-bg);
+}
+
+.workflow-detail p {
+  margin: 3px 0 0;
+  color: var(--olive-primary);
+  font: 500 0.75rem/1.45 var(--font-body);
+}
+
+@media (max-width: 640px) {
+  .project-workflow {
+    padding: 0.8rem;
+  }
+
+  .workflow-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .workflow-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

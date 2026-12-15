@@ -1,0 +1,27 @@
+/* Small accessibility/overflow fixes only. Original design files stay intact. */
+.cape-skip { position:fixed; top:8px; left:16px; padding:10px 20px; background:var(--olive-primary); color:var(--beige-bg); z-index:2000; transform:translateY(-200%); border-radius:100vw; font:700 .75rem var(--font-sans); }
+.cape-skip:focus { transform:translateY(0); }
+.sidebar-nav { min-height:0; overflow-y:auto; overscroll-behavior:contain; }
+.sidebar-drawer__header, .sidebar-drawer__footer { flex-shrink:0; }
+.sidebar-link--active { border-color:var(--olive-primary); }
+.footer-url { display:flex; flex-wrap:wrap; gap:18px; }
+:focus-visible { outline:2px solid var(--olive-muted); outline-offset:4px; }
+.modal-backdrop { overflow-y:auto; }
+.modal-content { max-height:calc(100dvh - 40px); overflow-y:auto; }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .ticker, .ticker__track, .dot-pulse, .live-pulse-icon { animation:none!important; } }
+/* Honor the original mobile CTA visibility even when base .btn loads later. */
+@media(max-width:640px) {
+  .top-nav .top-nav__cta { display:none; }
+  .top-nav .cape-logo__text { white-space:nowrap; }
+}
+/* A closed off-canvas drawer must not cast a shadow over the page. */
+.sidebar-drawer { visibility:hidden; }
+.sidebar-drawer--open { visibility:visible; }
+/* Allow the supplied horizontal project tabs to scroll within the original grid. */
+.telemetry-console > .console-nav, .telemetry-console > .console-display { min-width:0; }
+
+/* Keep the original wordmark readable beside the original menu on narrow screens. */
+@media(max-width:480px) {
+  .top-nav .cape-logo { gap:8px; }
+  .top-nav__actions { flex-shrink:0; }
+}

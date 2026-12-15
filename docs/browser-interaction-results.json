@@ -1,0 +1,30 @@
+[
+  {
+    "check": "Original navigation drawer opens and closes with Escape",
+    "passed": true
+  },
+  {
+    "check": "Original enrollment modal forwards program and first preference",
+    "passed": true
+  },
+  {
+    "check": "Student weekly check-in saves a draft to the real backend",
+    "passed": true
+  },
+  {
+    "check": "Student submits weekly work and evidence for manual review",
+    "passed": true
+  },
+  {
+    "check": "Founder opens the submitted record and requests a scored revision",
+    "passed": true
+  },
+  {
+    "check": "Student sees founder feedback and can submit a revision",
+    "passed": true
+  },
+  {
+    "check": "Original modal/login/application path preserves selection and completes a simulated INR 4,000 enrollment with server-confirmed 400000 paise order",
+    "passed": true
+  }
+]
